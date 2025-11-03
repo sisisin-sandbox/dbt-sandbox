@@ -8,3 +8,8 @@ dependencies = [
     "dbt-bigquery==1.9.2",
     "dbt-core==1.9.8",
 ]
+
+[dependency-groups]
+dev = [
+    "jafgen==0.4.14",
+]

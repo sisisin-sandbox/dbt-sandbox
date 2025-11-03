@@ -1,0 +1,6 @@
+{
+  "search.exclude": {
+    "dbt/logs": true,
+    "dbt/target": true
+  }
+}

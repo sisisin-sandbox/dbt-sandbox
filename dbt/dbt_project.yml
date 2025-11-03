@@ -11,6 +11,15 @@ models:
     +persist_docs:
       relation: true
       columns: true
+    staging:
+    mart:
+      +materialized: table
+
+seeds:
+  dbt_sime:
+    jaffle_db:
+      +schema: jaffle_db
+      +enabled: "{{ var('load_source_data', false) }}"
 
 query-comment:
   comment: 'foo'

@@ -1,7 +1,23 @@
+["dbt:seed"]
+description = "run dbt seed"
+dir = "dbt"
+run = "uv run dbt seed"
+
 ["dbt:run"]
+description = "run dbt run"
 dir = "dbt"
 run = "uv run dbt run"
 
 ["dbt:compile"]
+description = "run dbt compile"
 dir = "dbt"
 run = "uv run dbt compile"
+
+["dbt:init-source-data"]
+description = "initialize source data for jaffle_shop"
+dir = "dbt"
+run = [
+  "rm -rf seeds/jaffle_db",
+  "cd seeds && uv run jafgen && mv jaffle-data jaffle_db",
+  "uv run dbt seed --full-refresh --vars '{\"load_source_data\": true}'"
+]

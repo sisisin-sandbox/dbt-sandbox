@@ -7,4 +7,5 @@ dbt_sime:
       project: knowledgework-simenyan-sandbox
       dataset: dbt_local
       type: bigquery
+      threads: 8
   target: local
