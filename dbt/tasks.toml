@@ -1,0 +1,7 @@
+["dbt:run"]
+dir = "dbt"
+run = "uv run dbt run"
+
+["dbt:compile"]
+dir = "dbt"
+run = "uv run dbt compile"

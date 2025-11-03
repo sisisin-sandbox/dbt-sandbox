@@ -1,0 +1,17 @@
+name: dbt_sime
+
+profile: dbt_sime
+
+version: '1.0'
+
+require-dbt-version: '>=1.9.4'
+
+models:
+  dbt_sime:
+    +persist_docs:
+      relation: true
+      columns: true
+
+query-comment:
+  comment: 'foo'
+  job-label: True

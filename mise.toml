@@ -1,0 +1,16 @@
+[tools]
+uv = "0.9.5"
+
+[env]
+_.path = ["{{config_root}}/tools/bin"]
+_.file = ".env.local"
+MISE_AUTO_INSTALL = "{% if get_env(name='CI', default='') == 'true' %}0{% endif %}"
+
+[settings]
+experimental = true
+
+[task_config]
+includes = [
+  "tasks.toml",
+  "dbt/tasks.toml",
+]

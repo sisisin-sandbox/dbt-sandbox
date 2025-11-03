@@ -1,0 +1,10 @@
+dbt_sime:
+  outputs:
+    local:
+      location: asia-northeast1
+      method: oauth
+      priority: interactive
+      project: knowledgework-simenyan-sandbox
+      dataset: dbt_local
+      type: bigquery
+  target: local
